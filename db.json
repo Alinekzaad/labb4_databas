@@ -1,0 +1,7 @@
+{
+  "products": [
+    { "id": 1, "name": "Protein Pulver", "price": 399, "inStock": true },
+    { "id": 2, "name": "Creatine", "price": 199, "inStock": false },
+    { "id": 3, "name": "Shaker", "price": 79, "inStock": true }
+  ]
+}
